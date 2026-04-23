@@ -1,0 +1,2 @@
+Halo, ini adalah file pertama saya menggunakan Node.js.
+Saya sedang belajar menulis file dengan modul fs.
